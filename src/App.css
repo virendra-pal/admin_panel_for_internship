@@ -1,0 +1,16 @@
+/* Base layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: rgb(216, 214, 214);
+}
+
+/* Content area below header */
+.content-area {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  margin-top: 20px;
+}

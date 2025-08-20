@@ -1,0 +1,11 @@
+.add-ingredients {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+}
+
+.add-ingredient-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}

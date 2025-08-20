@@ -1,0 +1,91 @@
+.status {
+  float: right;
+  margin-right: 20px;
+}
+
+.scroll-container {
+  max-height: 350px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+  border-top: 1px solid rgb(206, 204, 204);
+}
+
+table {
+  width: 100%;
+}
+
+th, td {
+  padding: 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.ingredient-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.ingredient-checkbox {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgb(122, 121, 121);
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.ingredient-checkbox:checked {
+  background-color: rgb(122, 121, 121);
+}
+
+.ingredient-icon img {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 8px;
+  vertical-align: middle;
+} 
+
+
+.ingredient-status {
+  color: rgb(71, 165, 71);
+  font-weight: bold;
+}
+
+/* Pagination styles */
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.page-number,
+.arrow {
+  padding: 6px 12px;
+  border: none;
+  color: #8b8989;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.page-number.active {
+  font-weight: bold;
+  border: 1px solid #a5a5a5;
+}
+
+.page-number:hover,
+.arrow:hover {
+  background-color: #e0e0e0;
+}

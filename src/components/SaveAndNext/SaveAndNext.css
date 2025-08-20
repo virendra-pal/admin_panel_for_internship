@@ -1,0 +1,37 @@
+.form-actions {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.save-btn,
+.next-btn {
+  width: 130px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.save-btn {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background-color: #3dd144;
+}
+
+.next-btn {
+  background-color: #ffffff;
+  color: rgb(116, 116, 116);
+}
+
+.next-btn:hover {
+  background-color: #fefefe91;
+}

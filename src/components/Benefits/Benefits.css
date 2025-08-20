@@ -1,0 +1,169 @@
+/* Container */
+.benefits-form {
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  width: 100%;
+  margin: 0 4% 2% 4%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* Section Headings */
+.benefits-form h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #333;
+  padding-bottom: 4px;
+}
+
+/* Input Groups */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-group select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.input-group button,
+.benefits-form button {
+  font-size: 13px;
+  font-weight: bold;
+  color: #3a643b;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  align-items: center;
+  justify-content: center;
+}
+
+/* add-button */
+.add-button {
+  margin-bottom: 16px;
+}
+
+/* Emoji Button */
+.emoji-button {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.emoji-button:hover {
+  background-color: #e0a800;
+}
+
+/* prakriti-impact */
+
+.prakriti-impact-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 16px;
+}
+
+.prakriti-impact {
+  display: flex;
+  flex-direction: column;
+}
+
+.prakriti-impact input, select {
+  padding: 12px 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.prakriti-impact input:focus, select:focus {
+  border-color: #3a643b;
+  box-shadow: 0 0 0 2px rgba(58, 100, 59, 0.2);
+}
+
+.prakriti-impact select option {
+  padding: 8px;
+  font-size: 14px;
+  color: #333;
+  background-color: #fff;
+}
+
+.prakriti-impact label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  margin-left: 15px;
+}
+
+.prakriti-impact label span {
+    color: red;
+}
+
+/* emoji */
+
+.emoji-container {
+  position: relative;
+  display: inline-block;
+  background-color: #eaf2ea;
+  border: 1px dashed  #9db29d;
+  border-radius: 8px;
+}
+
+.emoji-button {
+  padding: px 0px;
+  font-size: 18px;
+  width: 110px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.emoji-button span {
+  color: black;
+}
+
+.emoji-button:hover {
+  background-color: #f0f0f0;
+}
+
+.emoji-label {
+  font-size: 14px;
+  color: #666;
+  
+}
+
+.emoji-picker-wrapper {
+  position: absolute;
+  bottom: 50px;
+  z-index: 1000;
+}
